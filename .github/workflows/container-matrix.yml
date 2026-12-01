@@ -56,7 +56,7 @@ jobs:
           KH_API_URL: https://v2202606367014469221.tail80fd67.ts.net
           KH_API_TOKEN: ${{ secrets.KH_API_TOKEN }}
           KH_WORKER_URL: https://v2202606367014469221.tail80fd67.ts.net/static/worker.tar.gz
-          KH_WORKER_SHA256: 825684668efc72220c798cbaa995efc0fcf7701e1aab173ba11e57bf0d711bfb
+          KH_WORKER_SHA256: db11b029bd2485f9dca6f06fb61cc23143e479fab0dccf90153c1aaecd76f5a9
           KH_DOCKER_MAX_IMAGES: "0"
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
